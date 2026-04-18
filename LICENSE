@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 이정은 (Jeongeun Lee)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+DISCLAIMER (본 저장소 고유 고지)
+
+This repository is a personal learning portfolio. The vessel, voyage, and
+emissions data contained herein are synthetic and do not represent any real
+company's operational data. The `efficiency_index` column and
+`regulation_flag` values are simplified learning-purpose proxies and are NOT
+official IMO CII calculations or ratings. The generative-AI prompt templates
+and sample outputs are educational demonstrations and do not substitute for
+formal legal or regulatory review.
+
+본 저장소는 개인 학습용 포트폴리오입니다. 선박·항차·배출 데이터는 전부 합성
+데이터이며 특정 기업의 운영 데이터가 아닙니다. `efficiency_index` 및
+`regulation_flag` 는 학습용 대리지표이며, 공식 IMO CII 산식·등급이 아닙니다.
+생성형 AI 프롬프트 템플릿 및 샘플 출력은 교육용 시연이며, 법적·규제적 공식
+검토를 대체하지 않습니다.
