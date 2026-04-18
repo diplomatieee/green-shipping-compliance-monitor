@@ -1,0 +1,24 @@
+route,fuel_type,total_voyages,high_risk_voyages,high_risk_pct
+Pyeongtaek - Bremerhaven,LNG,3,0,0.0
+Pyeongtaek - Bremerhaven,MGO,1,1,100.0
+Pyeongtaek - Bremerhaven,VLSFO,10,5,50.0
+Pyeongtaek - Los Angeles,LNG,8,0,0.0
+Pyeongtaek - Los Angeles,MGO,4,4,100.0
+Pyeongtaek - Los Angeles,VLSFO,12,4,33.3
+Pyeongtaek - Port Hueneme,LNG,11,0,0.0
+Pyeongtaek - Port Hueneme,VLSFO,13,8,61.5
+Pyeongtaek - Singapore,LNG,4,0,0.0
+Pyeongtaek - Singapore,MGO,1,1,100.0
+Pyeongtaek - Singapore,VLSFO,17,11,64.7
+Ulsan - Jeddah,LNG,6,0,0.0
+Ulsan - Jeddah,MGO,2,2,100.0
+Ulsan - Jeddah,VLSFO,15,8,53.3
+Ulsan - Rotterdam,LNG,4,0,0.0
+Ulsan - Rotterdam,MGO,4,4,100.0
+Ulsan - Rotterdam,VLSFO,5,2,40.0
+Ulsan - Southampton,LNG,7,0,0.0
+Ulsan - Southampton,MGO,1,1,100.0
+Ulsan - Southampton,VLSFO,10,7,70.0
+Ulsan - Zeebrugge,LNG,5,0,0.0
+Ulsan - Zeebrugge,MGO,4,4,100.0
+Ulsan - Zeebrugge,VLSFO,20,11,55.0
